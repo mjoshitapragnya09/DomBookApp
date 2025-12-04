@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Management App - Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Book Management - Admin</h1>
+    <a href="index.html" class="btn secondary-btn">Back to Home</a>
+  </header>
+
+  <main class="admin-container">
+    <!-- Add Book Form -->
+    <section class="card form-card">
+      <h2>Add New Book</h2>
+      <form id="bookForm">
+        <div class="form-group">
+          <label for="title">Title</label>
+          <input id="title" type="text" placeholder="Enter book title" required />
+        </div>
+
+        <div class="form-group">
+          <label for="author">Author</label>
+          <input id="author" type="text" placeholder="Enter author name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" required>
+            <option value="">Select category</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Technical">Technical</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn primary-btn full-width">Add Book</button>
+      </form>
+    </section>
+
+    <!-- Sort / Filter Controls -->
+    <section class="controls">
+      <div class="control-group">
+        <button id="sortAscBtn" class="btn secondary-btn">Sort by Title A → Z</button>
+        <button id="sortDescBtn" class="btn secondary-btn">Sort by Title Z → A</button>
+      </div>
+
+      <div class="control-group">
+        <label for="filterCategory">Filter by Category:</label>
+        <select id="filterCategory">
+          <option value="All">All</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Comedy">Comedy</option>
+          <option value="Technical">Technical</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Books Grid -->
+    <section class="books-section">
+      <h2>Books List</h2>
+      <div id="booksContainer" class="books-grid">
+        <!-- Cards will be rendered here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
